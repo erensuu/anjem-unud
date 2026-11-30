@@ -1,12 +1,3 @@
-(function () {
-    const box = document.getElementById('maintenance');
-    if (!box) return;
-    document.body.classlist.add('maintenance');
-    [...document.body.children].forEach((el) => {
-        if (el !== box && el.tagName !== 'SCRIPT') el.innert = true;
-    });
-});
-
 const WA_GROUP = 'NYURUH YUK';
 
 const waUrl = (text) => `https://chat.whatsapp.com/Kjsj1eLt6Gi3Tu5qyz4yFH?text=${encodeURIComponent(text)}`;
