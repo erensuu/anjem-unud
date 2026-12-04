@@ -1,151 +1,174 @@
 <!DOCTYPE html>
 <html lang="id">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="icon" href="/favicon.ico" sizes="48x48">
-    <link rel="icon" href="/favicon.png" type="image/png" sizes="192x192">
-    <link rel="apple-touch-icon" href="/favicon.png">
-    <title>JEMPUD - Anjem UNUD, Antar Jemput & Jastip Mahasiswa Jimbaran</title>
-    <meta name="description" content="JEMPUD: layanan anjem (antar jemput) dan jastip mahasiswa Udayana">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="style.css">
-    <meta name="google-site-verification" content="hQ5SFdtiSfYtR6PUQTR7pQo_P91yMCdVMjwaeUW1lpI" />
-    <script type="application/ld+json">
-        {
-            "@context": "https://schema.org",
-            "@type": "WebSite",
-            "name": "JEMPUD",
-            "alternateName": ["JEMPUD UNUD", "Anjem UNUD"],
-            "url": g"https://anjemunud.vercel.app/"
-        }
-    </script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>JEMPUD - Anjem UNUD, Antar Jemput &amp; Jastip Mahasiswa Jimbaran</title>
+<meta name="description" content="JEMPUD (Anjem UNUD): layanan antar jemput dan jastip dari mahasiswa untuk mahasiswa Universitas Udayana, kampus Jimbaran.">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/favicon.png" type="image/png" sizes="192x192">
+<link rel="apple-touch-icon" href="/favicon.png">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebSite","name":"JEMPUD","alternateName":["JEMPUD UNUD","Anjem UNUD"],"url":"https://anjemunud.vercel.app/"}
+</script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <div id="loader">
-        <div class="loader-box">
-            <div class="loader-logo"><img src="images/logo-putih.webp" alt="JEMPUD UNUD" width="245" height="90"></div>
-            <div class="dots"><span></span><span></span><span></span></div>
-        </div>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="star" viewBox="0 0 24 24"><path d="M12 2l3 7 7 .6-5.3 4.7 1.7 7.2L12 17.8l-6.4 3.7 1.7-7.2L2 9.6 9 9z" fill="#FF3B30" stroke="#111" stroke-width="1.4" stroke-linejoin="round"/></symbol>
+<symbol id="tri" viewBox="0 0 24 24"><path d="M12 3l10 18H2z" fill="#B8B5FF" stroke="#111" stroke-width="1.4" stroke-linejoin="round"/></symbol>
+<symbol id="sp" viewBox="0 0 24 24"><path d="M12 0c1 7 5 11 12 12-7 1-11 5-12 12-1-7-5-11-12-12 7-1 11-5 12-12z"/></symbol>
+</defs></svg>
+
+<nav><div class="wrap">
+  <a href="#home" aria-label="JEMPUD"><div class="lg a-logo" role="img" aria-label="JEMPUD"></div></a>
+  <button class="burger" id="burger" aria-label="Buka menu">☰</button>
+  <div class="links" id="links">
+    <a href="#home">Home</a><a href="#pricelist">Price List</a><a href="#about">About Us</a><a href="#services">Services</a><a href="#why">Why Us</a><a href="#tutorial">Tutorial</a>
+    <a class="pl2" href="#cta">Join Grup</a>
+  </div>
+</div></nav>
+
+<main>
+<section id="home" style="padding:30px 0">
+  <span class="fs d d-star" style="right:-30px;top:0"></span>
+  <span class="fs d d-cir" style="right:24%;top:8%"></span>
+  <span class="fs sq" style="left:2%;top:36%"></span>
+  <span class="fs d d-tri" style="left:46%;top:24%;--k:0.26"></span>
+  <div class="wrap hero">
+    <div>
+      <span class="stars"><svg width="18" viewBox="0 0 24 24" fill="#111"><use href="#sp"/></svg>★ ★ ★ ★ ★</span>
+      <h1><span>Antar Jemputnya</span><em>Mahasiswa</em><span class="bl">di Jimbaran</span></h1>
+      <div class="btns"><a class="btn" href="#cta">Hubungi Kami</a><a class="btn l" href="#services">Lihat Layanan</a></div>
     </div>
-
-    <div class="road" id="road">
-        <svg id="roadSvg" aria-hidden="true">
-            <path id="roadBase"></path>
-            <path id="roadDash"></path>
-        </svg>
-        <div id="scooter" aria-hidden="true"><img src="images/motor.png" alt=""></div>
+    <div class="hv">
+      <div class="a-hero" role="img" aria-label="Maskot JEMPUD naik motor"></div>
+      <div class="chat">
+        <div class="ch"><span class="av a-face"></span><div>MINJEMgi<small>Online</small></div></div>
+        <div class="log" id="log" aria-live="polite"><div class="m me">MAU PESEN APA BOSSS</div><div class="m bot">Mau gaco boskuu bisa tak</div><div class="m me">FEE 100k ya bos</div></div>
+        <div class="cf"><input id="msg" placeholder="NGOMONG APA KEK GITU...." aria-label="Pesan"><button class="btn" id="send" type="button">Send →</button></div>
+      </div>
     </div>
+  </div>
+</section>
 
-    <nav id="nav">
-        <a href="#home" class="logo"><img src="images/logo-putih.webp" alt="JEMPUD UNUD" width="109" height="40"></a>
-        <button class="burger" id="burger" aria-label="Menu">☰</button>
-        <div class="links" id="links">
-        <a href="#home">Home</a><a href="#about">About Us</a><a href="#layanan">Services</a>
-        <a href="#kenapa">Why Us?</a><a href="#cara">Tutorial</a><a href="#pricelist">Price List</a>
-        <a href="#kontak" class="join">Join Group</a>
-        </div>
-    </nav>
+<section id="about" style="padding-top:110px">
+  <span class="fs d d-tri" style="left:22%;top:6%;--k:0.28"></span>
+  <span class="fs d d-cir" style="right:10%;top:3%"></span>
+  <span class="fs d d-star" style="right:-30px;bottom:4%"></span>
+  <div class="wrap">
+    <span class="bd" style="position:relative;z-index:2;margin-left:-6px">ABOUT US</span>
+    <div class="about">
+      <p>JEMPUD atau Anjem UNUD hadir karena mobilitas harian di lingkungan kampus Universitas Udayana belum sepenuhnya terlayani dengan baik oleh transportasi biasa. Di sisi lain, kami juga ingin ngasih kesempatan buat temen-temen mahasiswa Unud yang pengin nambah uang saku sambil kuliah. Jadi, ini layanan dari mahasiswa untuk mahasiswa. Harapannya, bisa dijangkau lebih luas, nggak cuma mahasiswa, tapi juga siapa pun di sekitar kampus. Pokoknya, nyaman buat semua!</p>
+      <div class="a-about" role="img" aria-label="Maskot JEMPUD"></div>
+    </div>
+  </div>
+</section>
 
-    <header class="hero" id="home">
-        <h1>Antar Jemputnya Mahasiswa di Jimbaran</h1>
-        <p>Solusi hemat mahasiswa lewat #ChatAja </p>
-        <div class="hero-btns">
-        <a class="btn" href="#kontak">Hubungi Kami</a><a class="btn alt" href="#layanan">Lihat Layanan</a>
-        </div>
-    </header>
+<section id="services">
+  <span class="fs d d-cir" style="right:10%;top:16%"></span>
+  <span class="fs d d-star" style="right:-30px;bottom:0"></span>
+  <div class="wrap">
+    <div class="head"><span class="bd">Our Services</span><br><span class="pill"><svg viewBox="0 0 24 24"><use href="#sp"/></svg>Layanan utama untuk kebutuhan harian mu</span></div>
+    <div class="g3">
+      <div class="card"><h3>Antar Jemput</h3><p>Diantar atau dijemput di lingkungan kampus dan jimbaran</p></div>
+      <div class="card w"><h3>Jasa Titip</h3><p>Makanan, minuman, alat tulis, sampai keperluan lain. Cukup titip, kami belikan lalu antar</p></div>
+      <div class="card"><h3>Kebutuhan Lainnya</h3><p>Ada keperluan lain? Tanyakan saja, siapa tahu kami bisa bantu!</p></div>
+    </div>
+  </div>
+</section>
 
-    <section class="about reveal" id="about"><div class="wrap">
-        <h2>About Us</h2>
-        <p class="sub">JEMPUD atau Anjem UNUD hadir karena mobilitas harian di lingkungan kampus Universitas Udayana belum sepenuhnya terlayani dengan baik oleh transportasi biasa. Di sisi lain, kami juga ingin ngasih kesempatan buat temen-temen mahasiswa Unud yang pengin nambah uang saku sambil kuliah. Jadi, ini layanan dari mahasiswa untuk mahasiswa. Harapannya, bisa dijangkau lebih luas, nggak cuma mahasiswa, tapi juga siapa pun di sekitar kampus. Pokoknya, nyaman buat semua!</p>
-    </div></section>
+<section id="why">
+  <span class="fs d d-cir" style="right:8%;top:18%"></span>
+  <span class="fs d d-fan" style="left:30%;top:2%;--k:.5"></span>
+  <div class="wrap">
+    <div class="head"><span class="bd">WHY US?</span><br><span class="pill"><svg viewBox="0 0 24 24"><use href="#sp"/></svg>Biar Kita Aja yang Repot! 🛵💨 Karena kami mengerti kebutuhan mahasiswa</span></div>
+    <div class="g3">
+      <div class="card"><h3>Driver Mahasiswa</h3><p>Dari mahasiswa untuk mahasiswa dan sekitar, juga karena kita udah khatam jimbo cuy</p></div>
+      <div class="card w"><h3>Aman, Cepat &amp; Fleksibel</h3><p>Pesan lewat chat pribadi atau grup, dijawab driver, cuss pesanan mu diambil</p></div>
+      <div class="card"><h3>Terjangkau &amp; Mudah Diakses</h3><p>Soal harga? Tenang aja harga sudah pasti terjangkau untuk dompet mahasiswa</p></div>
+    </div>
+  </div>
+</section>
 
-    <section class="reveal" id="layanan"><div class="wrap">
-        <h2>Our Services</h2>
-        <p class="sub">Layanan utama untuk kebutuhan harian mu</p><div class="grid">
-        <div class="card big"><h3>Antar Jemput</h3><p>Diantar atau dijemput di lingkungan kampus dan jimbaran</p></div>
-        <div class="card"><h3>Jasa Titip</h3><p>Makanan, minuman, alat tulis, sampai keperluan lain. Cukup titip, kami belikan lalu antar</p></div>
-        <div class="card big"><h3>Kebutuhan Lainnya</h3><p>Ada keperluan lain? Tanyakan saja, siapa tahu kami bisa bantu!</p></div>
-    </div></section>
+<section id="stats"><div class="wrap g4 sg">
+  <div class="stat"><div class="mg a-s1"></div><div class="num" data-to="20">20</div><span class="lab">Driver Aktif</span></div>
+  <div class="stat"><div class="mg a-s2"></div><div class="num" data-to="3">3</div><span class="lab">WA Group</span></div>
+  <div class="stat"><div class="mg a-s3"></div><div class="num" data-to="700" data-s="+">700+</div><span class="lab">Order Complete</span></div>
+  <div class="stat"><div class="mg a-s4"></div><div class="num" data-to="1000" data-s="+">1000+</div><span class="lab">Members Group</span></div>
+</div></section>
 
-    <section class="about reveal" id="kenapa" style="border:0"><div class="wrap">
-        <h2>Why Choose Us?</h2>
-        <p class="sub">Biar Kita Aja yang Repot! 🛵💨 Karena kami mengerti kebutuhan mahasiswa</p>
-        <div class="grid">
-            <div class="card"><h3>Dari Mahasiswa</h3><p>Dari mahasiswa untuk mahasiswa dan sekitar, juga karena kita udah khatam jimbo cuy</p></div>
-            <div class="card"><h3>Cepat & Fleksibel</h3><p>Pesan lewat chat pribadi atau grup, dijawab driver, cuss pesanan mu diambil</p></div>
-            <div class="card"><h3>Murah abies</h3><p>Soal harga? Tenang aja harga sudah pasti terjangkau untuk dompet mahasiswa</p></div>
-        </div>
-    </div></section>
+<section id="reviews"><div class="wrap">
+  <div class="head"><span class="bd" style="font-size:clamp(1.8rem,5vw,3.6rem)">OUR</span> <span class="bd" style="font-size:clamp(1.8rem,5vw,3.6rem);transform:rotate(1deg)">CUSTOMER</span><br><span class="pill"><svg viewBox="0 0 24 24"><use href="#sp"/></svg>REVIEWS</span></div>
+  <div class="g4 rvg">
+    <div class="rv"><div class="a-av1"></div><span>Isi ulasan pelanggan di sini</span><div class="st"><svg viewBox="0 0 24 24"><use href="#sp"/></svg><svg viewBox="0 0 24 24"><use href="#sp"/></svg><svg viewBox="0 0 24 24"><use href="#sp"/></svg><svg viewBox="0 0 24 24"><use href="#sp"/></svg></div></div>
+    <div class="rv"><div class="a-av2"></div><span>Isi ulasan pelanggan di sini</span><div class="st"><svg viewBox="0 0 24 24"><use href="#sp"/></svg><svg viewBox="0 0 24 24"><use href="#sp"/></svg><svg viewBox="0 0 24 24"><use href="#sp"/></svg><svg viewBox="0 0 24 24"><use href="#sp"/></svg></div></div>
+    <div class="rv"><div class="a-av1"></div><span>Isi ulasan pelanggan di sini</span><div class="st"><svg viewBox="0 0 24 24"><use href="#sp"/></svg><svg viewBox="0 0 24 24"><use href="#sp"/></svg><svg viewBox="0 0 24 24"><use href="#sp"/></svg><svg viewBox="0 0 24 24"><use href="#sp"/></svg></div></div>
+    <div class="rv"><div class="a-av2"></div><span>Isi ulasan pelanggan di sini</span><div class="st"><svg viewBox="0 0 24 24"><use href="#sp"/></svg><svg viewBox="0 0 24 24"><use href="#sp"/></svg><svg viewBox="0 0 24 24"><use href="#sp"/></svg><svg viewBox="0 0 24 24"><use href="#sp"/></svg></div></div>
+  </div>
+</div></section>
 
-    <section class="reveal" id="cara"><div class="wrap">
-        <h2>Tutor Bray!🤩</h2>
-        <p class="sub">Gampang banget cuy, tinggal chat aja</p>
-        <div class="steps">
-            <div class="step"><h3>Chat</h3><p>Hubungi kami via WhatsApp Group</p></div>
-            <div class="step"><h3>Pesan</h3><p>Pesan layanan yang kamu butuhkan, jangan lupa alamatnya ya!</p></div>
-            <div class="step"><h3>Terima Pesanan</h3><p>Tunggu sebentar, pesanan mu akan segera diantar atau dijemput</p></div>
-            <div class="step"><h3>Bayar</h3><p>Tarif sesuai deal, jangan lupa kasih buktinya ya bray!</p></div>
-        </div>
-    </div></section>
+<section id="tutorial">
+  <span class="fs d d-star" style="left:-24px;top:4%"></span>
+  <span class="fs sq" style="left:40%;top:2%"></span>
+  <span class="fs d d-tri" style="right:20%;top:20%;--k:0.39"></span>
+  <span class="fs d d-cir" style="left:2%;bottom:3%"></span>
+  <div class="wrap">
+    <div class="head"><span class="bd">TUTOR !</span><br><span class="pill"><svg viewBox="0 0 24 24"><use href="#sp"/></svg>Gampang banget cuy, tinggal chat aja</span></div>
+    <div class="g4 tg">
+      <div class="tw"><div class="tl"><i>1</i>CHAT</div><div class="tc" style="--c:var(--pu)"><div class="ch"><span class="av a-face"></span><div>Minjem<small>Online</small></div></div><div class="log"><div class="m me">Hubungi kami via WhatsApp Group</div><div class="m bot">OKEEY</div></div><div class="cf"><input placeholder="Ketik Disini...." aria-label="Contoh pesan" disabled><span class="btn">Send →</span></div></div></div>
+      <div class="tw"><div class="tl"><i>2</i>Pesan</div><div class="tc" style="--c:var(--y)"><div class="ch"><span class="av a-face"></span><div>Minjem<small>Online</small></div></div><div class="log"><div class="m me">Pesan layanan yang kamu butuhkan, jangan lupa alamatnya ya!</div><div class="m bot">Gacoan diantar ke ****************</div></div><div class="cf"><input placeholder="Ketik Disini...." aria-label="Contoh pesan" disabled><span class="btn">Send →</span></div></div></div>
+      <div class="tw"><div class="tl"><i>3</i>Terima Pesanan</div><div class="tc" style="--c:var(--g)"><div class="ch"><span class="av a-face"></span><div>Minjem<small>Online</small></div></div><div class="log"><div class="m me">Tunggu sebentar, pesanan mu akan segera diantar atau dijemput</div><div class="m bot">Okey ditunggu kak</div></div><div class="cf"><input placeholder="Ketik Disini...." aria-label="Contoh pesan" disabled><span class="btn">Send →</span></div></div></div>
+      <div class="tw"><div class="tl"><i>4</i>Bayar</div><div class="tc" style="--c:var(--r)"><div class="ch"><span class="av a-face"></span><div>Minjem<small>Online</small></div></div><div class="log"><div class="m me">Tarif sesuai deal, jangan lupa kasih buktinya ya bray!</div><div class="m bot">Terimakasih kak</div></div><div class="cf"><input placeholder="Ketik Disini...." aria-label="Contoh pesan" disabled><span class="btn">Send →</span></div></div></div>
+    </div>
+  </div>
+</section>
 
-    <section class="about reveal" id="pricelist"><div class="wrap">
-        <h2>Pricelist</h2>
-        <p class="sub">Harga bersahabat untuk dompet mahasiswa, kamu bisa melihatnya di poster di bawah ini</p>
+<section id="pricelist">
+  <span class="fs d d-star" style="left:-20px;top:4%"></span>
+  <span class="fs sq" style="left:26%;top:3%"></span>
+  <span class="fs d d-cir" style="left:2%;bottom:4%"></span>
+  <div class="wrap">
+    <div class="ph"><span class="bd">PRICE LIST</span><br><div class="navy">JASTIP &amp; ANJEM</div><span class="pill"><svg viewBox="0 0 24 24"><use href="#sp"/></svg>MOTOR</span></div>
+    <div class="panel">
+      <div><h4>🛒 JASTIP (JASA TITIP)</h4><p>0-1 km : 8k</p><p>1-2 km : 9k</p><p>Tiap +300m: +1k</p></div>
+      <div><h4>🛵 ANJEM (ANTAR JEMPUT)</h4><p>0-1 km : 7k</p><p>1-2 km : 9k</p><p>Tiap +300m : +1k</p></div>
+      <div class="pm a-motor" role="img" aria-label="Maskot rakun dan rubah naik motor"></div>
+    </div>
+  </div>
+</section>
 
-        <div class="price-layout">
-            <figure class="poster">
-                <img src="images/pricelist.webp" alt="Poster Pricelist JEMPUD" id="posterImg" loading="lazy">
-                <figcaption>Klik untuk memperbesar</figcaption>
-            </figure>
+<section id="mobil">
+  <span class="fs d d-star" style="left:-20px;top:4%"></span>
+  <span class="fs sq" style="left:26%;top:3%"></span>
+  <div class="wrap">
+    <div class="ph"><span class="bd">PRICE LIST</span><br><div class="navy">JASTIP &amp; ANJEM</div><span class="pill"><svg viewBox="0 0 24 24"><use href="#sp"/></svg>MOBIL</span><div style="position:absolute;left:min(56%,560px);top:78px;font-weight:700;font-size:1.2rem">*denpasar only</div></div>
+    <div class="panel" style="grid-template-columns:1fr">
+      <div style="max-width:55%"><p>0 - 1km : 14.000</p><p>3.800/km dan selanjutnya</p><p>diatas 1km tambah km +3.800</p><p style="margin-top:12px">Untuk sewa buat wisuda kita start from Rp150.000</p></div>
+      <div class="pm a-car" role="img" aria-label="Maskot mengendarai mobil JEMPUD"></div>
+    </div>
+  </div>
+</section>
 
-            <div class="price-list">
-                <ul>
-                    <li><span>Antar Jemput sekitar kampus Jimbaran</span><b>Rp 5.000 - Rp 7.000</b></li>
-                    <li><span>Jasa Titip sekitar kampus Jimbaran</span><b>Rp 7.000 - Rp 10.000</b></li>
-                    <li><span>Area Taman Griya</span><b>Rp12.000 - Rp15.000</b></li>
-                    <li><span>Uluwatu</span><b>Rp12.000 - Rp15.000</b></li>
-                    <li><span>Ungasan</span><b>Rp15.000 - Rp20.000</b></li>
-                </ul>
-                <div class="note">
-                    <p class="note">Di luar rute yang ada, harga akan sesuai kesepakatan dengan driver ya.</p>
-                    <p class="note">Pembayaran: QRIS, Transfer Bank, E-Wallet</p>
-                </div>
-            </div>
-            <div id="lightbox"><img src="" alt="Pricelist diperbesar"></div>
-        </div>
-    </div></section>
+<section class="cta" id="cta">
+  <span class="fs d d-star" style="left:6%;top:30%"></span>
+  <span class="fs sq" style="right:6%;top:14%"></span>
+  <span class="fs d d-cir" style="left:4%;bottom:6%"></span>
+  <span class="fs d d-tri" style="right:16%;bottom:6%;--k:0.39"></span>
+  <div class="wrap">
+    <h2>Siap diJEMPUD?</h2>
+    <p>Gabung grup WhatsApp kami, lalu tinggal chat kebutuhanmu</p>
+    <a class="btn" href="https://chat.whatsapp.com/ISI_LINK_GRUP" target="_blank" rel="noopener noreferrer">Gabung Grup WhatsApp</a>
+  </div>
+</section>
+</main>
 
-    <section class="cta reveal" id="kontak"><div class="wrap">
-        <h2>Siap diJEMPUD?</h2>
-        <p class="sub">Kalian geng mana nih ton? yuks join sesuai domisili kalian</p>
-        
-        <div class="geng-grid">
-            <div class="geng-card jimbo">
-                <h3>Geng Jimbo</h3>
-                <p>Geng Jimbo boleh join sini yaa!</p>
-                <a class="btn" href="https://chat.whatsapp.com/Kjsj1eLt6Gi3Tu5qyz4yFH" target="_blank" rel="noopener noreferrer">Grup Jimbaran 1</a>
-                <a class="btn" href="https://chat.whatsapp.com/KLqcqZrQzTZJLw8tTOOYg6" target="_blank" rel="noopener noreferrer">Grup Jimbaran 2</a>
-            </div>
+<footer>
+  <div><a href="#">Instagram</a><a href="#">TikTok</a><a href="https://chat.whatsapp.com/ISI_LINK_GRUP" target="_blank" rel="noopener noreferrer">WhatsApp</a></div>
+  <div style="margin-top:8px">© 2026 JEMPUD. All rights reserved.</div>
+</footer>
 
-            <div class="geng-card kodya">
-                <h3>Geng Kodya</h3>
-                <p>Kita sudah tersedia di Denpasar guyss</p>
-                <a class="btn" href="https://chat.whatsapp.com/KIyYf2IpQU08MI35TuNWTe" target="_blank" rel="noopener noreferrer">Grup Denpasar</a>
-            </div>
-        </div>
-    </div></section>
-
-    <footer>
-        <div>
-            <a href="https://www.instagram.com/jempud_unud/?utm_source=ig_web_button_share_sheet" target="_blank" rel="noopener noreferrer">Instagram</a>
-            <a href="https://www.tiktok.com/@graicyyyeeelllaaa" target="_blank" rel="noopener noreferrer">TikTok</a>
-            <a href="https://chat.whatsapp.com/GsO3uhhAqo2Ai5mBuWRsrD" target="_blank" rel="noopener noreferrer" data-wa>WhatsApp</a>
-        </div>
-        <div style="margin-top: 8px;">© <span id="tahun"></span> JEMPUD. All rights reserved.</div>
-    </footer>
-    <script src="script.js"></script>
+<script src="script.js"></script>
 </body>
 </html>
